@@ -1,0 +1,5 @@
+period,start,end,Mon,Tue,Wed,Thu,Fri
+1,08:50,10:20,tm subject1,tm subject4,tm subject7,,tm subject11
+2,10:30,12:00,tm subject2,,tm subject8,tm subject9,tm subject12
+3,13:00,14:30,,tm subject5,,tm subject10,
+4,14:40,16:10,tm subject3,tm subject6,,,
